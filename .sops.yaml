@@ -14,7 +14,7 @@ creation_rules:
     # The devnet ingress key, held only by the platform ArgoCD devnet ingress
     # plugin.
     age: >-
-      age1mzvjwqm3vqlq0v6lqgppadn9lwkzqssukehf5l784z346mph4uuqeu63pa
+      age1vt8w29gumdurclgvta9xct2qucrdw44nhs48ncl85qgdk9lxr9ssc0qcyl
     pgp: >-
       80DB2B4EF6CA4D9829C280605636BC0E08138A24,
       69F66EEA7AE36CCB77DDB8CA1BC39532FB4A2DBD,
